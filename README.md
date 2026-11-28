@@ -82,7 +82,7 @@ Si la infactibilidad no baja al menos a la mitad, se multiplica la penalización
 ├── pruebas.py                 # Pruebas en casos con solución conocida
 ├── ejemplo_rlc.py             # Ejemplo del circuito RLC: resultados, figuras y tolerancias
 ├── comparar_rendimiento.py    # Comparación de minimizadores (tabla de rendimiento)
-├── figura_filtro.py           # Figura de la derivada filtrada
+├── ejemplo_general.py         # Otra planta y otro controlador: G(s) = 10/s² con │                              # un compensador de adelanto
 ├── requirements.txt
 ├── informe/
 │   ├── Informe_Mendoza_Ruben.pdf
